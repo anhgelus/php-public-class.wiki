@@ -10,29 +10,17 @@ _It's very easy !_
 Step 1 - **Create the index.php** :
 > Add Rooter.php in your class Folder
 
-> Create the public folder
-
-> Use the namespace `App\Rooter\Rooter`
-
-> Create an variable to get the URI (`(string)$_SERVER['REQUEST_URI']`)
-
-> Declare a new Rooter Object
-
-> Get the content with `Rooter()->root((string)$_SERVER['REQUEST_URI'])`
-
-> Get the Page Title with `Rooter()->getPageTitle()`
-
-> Require the HTML Base page
-
-**It's like that**
+> Create the index.php liek that
 
 `use App\Rooter\Rooter;`
 
 `$uri = (string)$_SERVER['REQUEST_URI'];`
 
-`$rooter = new Rooter();`
-`$content = $rooter->root($uri);`
+`$rooter = new Rooter($uri);`
+`$rooter->setSiteName('SITE NAME HERE')`
+`$content = $rooter->root();`
 `$pageTitle = $rooter->getPageTitle();`
+`$desc = $rooter->getPageDesc();`
 
 
 `require dirname(__DIR__) . DIRECTORY_SEPARATOR . 'elements/html.php';`
@@ -47,6 +35,6 @@ Step 2 - **Create your first page**:
 
 > Put your code in this page
 
-> Start a server with LAMP / WAMP / PHP Developement Server (`php -S localhost:0000`)
+> Start a server with LAMP / WAMP / PHP Developement Server (`php -S localhost:XXXX`)
 
 > See your beautiful page
