@@ -10,7 +10,7 @@ _It's very easy !_
 Step 1 - **Create the index.php** :
 > Add Rooter.php in your class Folder
 
-> Create the index.php liek that
+> Create the index.php like that
 
 `use App\Rooter\Rooter;`
 
